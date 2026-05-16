@@ -70,6 +70,7 @@ p {
 
 .details_container_container { /* This is NOT legacy and you should remember that. */
     align-self: center;
+    padding-bottom: 20vh;
 }
 
 .details_container {
