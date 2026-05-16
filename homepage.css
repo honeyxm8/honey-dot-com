@@ -73,3 +73,10 @@ p {
 .twitch-link:hover {
     color: #623ec5;
 }
+
+.minny_min {
+    position: absolute;
+
+    color: #ffffff04;
+    font-size: 1em;
+}

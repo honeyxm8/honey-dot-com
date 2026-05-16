@@ -76,6 +76,8 @@ p {
     display: inline-block;
     align-self: center;
 
+    max-width: 80vw;
+
     width: 50em;
     padding-top: 6em;
 }
