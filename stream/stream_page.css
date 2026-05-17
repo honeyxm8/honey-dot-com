@@ -63,6 +63,8 @@ p {
 .goal_container p {
     font-size: 3em;
 
+    padding-bottom: 0.2em;
+
     text-align: center;
 }
 
