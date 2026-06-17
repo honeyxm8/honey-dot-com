@@ -24,7 +24,7 @@ p {
 
     color: #ffffff;
     opacity: 0.9;
-
+    
     padding-left: 0vw;
 }
 
@@ -62,9 +62,7 @@ p {
 
 .goal_container p {
     font-size: 3em;
-
     padding-bottom: 0.2em;
-
     text-align: center;
 }
 
@@ -76,11 +74,8 @@ p {
 }
 
 .details_container {
-    display: inline-block;
     align-self: center;
-
     max-width: 80vw;
-
     width: 50em;
     padding-top: 6em;
 }
