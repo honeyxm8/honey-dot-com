@@ -1,6 +1,23 @@
 :root {
     --ow1-orange: #f3981e;
     --ow2-orange: #f0640c;
+
+    --challenge-width: 1000px;
+    --challenge-margin: 30px;
+    --challenge-padding: 25px;
+    
+    --fs-challenge-title: 3em;
+    --fs-challenge-description: 2em;
+}
+
+@media (max-width: 1200px) {
+    :root {
+        --challenge-width: 700px;
+        --challenge-margin: 30px;
+
+        --fs-challenge-title: 1.8em;
+    --fs-challenge-description: 1.4em;
+    }
 }
 
 @font-face {
@@ -46,7 +63,7 @@ body {
 }
 
 
-.content_wrapper {
+.challenges_wrapper {
     min-width: 100vw;
     min-height: 100vh;
     width: 100%;
@@ -57,9 +74,11 @@ body {
     align-items: center;
 }
 
-.content_container {
+.challenges_container {
 
-    width: 60vw;
+    width: var(--challenge-width);
+    max-width: 90vw;
+
     height: 100%;
     min-height: 100vh;
 
@@ -67,100 +86,70 @@ body {
     flex-direction: column;
 }
 
-
 .challenge {
-    gap: 2em;
-    display: flex;
+    margin-bottom: var(--challenge-margin);
+
     background-color: #0f0d0b;    
     background-image: 
         url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E"),
         linear-gradient(300deg, #00000000 20%, #f0630c10 80%);
 
-    padding-top: 2em;
-    padding-bottom: 2em;
-    padding-left: 3em;
-    padding-right: 3em;
     
+    gap: 3%;
+    display: flex;
 
-    border-radius: 2em;
+    padding-top: var(--challenge-padding);
+    padding-bottom: var(--challenge-padding);
+    padding-left: calc(var(--challenge-padding) * 1.5);
+    padding-right: calc(var(--challenge-padding) * 1.5);
+
+
+    border-radius: var(--challenge-padding);
 
     outline-style: solid;
     outline-color: var(--ow1-orange);
     outline-width: 2px;
 
-    box-shadow: 0 0 7em 0em #f0630c34;
 }
 
 
 .challenge .icon {
-    width: 7em;
-    height: 7em;
-    /* stroke-width: 5px;
-    stroke: #ffffff; */
+    width: calc(var(--challenge-width) / 10);
+    height: calc(var(--challenge-width) / 10);
 }
 
 .challenge .hero_portrait {
-    width: 8em;
-    height: 8em;
+    width: calc(var(--challenge-width) / 10);
+    height: calc(var(--challenge-width) / 10);
+
     align-self: flex-end;
     margin-left: auto;
+    margin-bottom: auto;
 
     background-color: #f0630c21;
 
-    border-radius: 2em;
+    border-radius: calc(var(--challenge-width) / 80);
     
     outline-style: solid;
     outline-width: 2px;
     outline-color: var(--ow1-orange);
 }
 
+.challenge .details {
+    width: 80%;
+}
+
 .challenge .details h2 {
     font-family: "kenyan-coffee";
-    color: #fffffff8;
+    color: #fffffff3;
 
-    font-size: 2.7em;
+    font-size: var(--fs-challenge-title);
 }
 
 .challenge .details p {
     font-family: "kenyan-coffee-it";
     color: #ffffffec;
 
-    font-size: 2em;
-    max-width: 80em;
-}
-
-.title {
-    color: #f07a2b;
-    font-family:  'quicksand', sans-serif;
-    font-weight: 500;
-    font-size: 5vw;
-
-    text-align: center;
-    padding-top: 6vw;
-    padding-bottom: 3vw;
-}
-
-p {
-    color: #ffffff;
-    font-family: 'quicksand', sans-serif;
-    font-weight: 400;
-    font-size: 2vw;
-    opacity: 0.9;
-
-    padding-left: 0vw;
-    text-align: left;
-}
-
-
-.noise-texture {
-    background: #ffffff;
-    position: relative;
-}
-
-.noise-texture::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    filter: url(#noise-texture);
-    pointer-events: none;
+    font-size: var(--fs-challenge-description);
+    max-width: 100%;
 }
