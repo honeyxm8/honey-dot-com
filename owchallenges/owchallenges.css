@@ -1,6 +1,7 @@
 :root {
     --ow1-orange: #f3981e;
     --ow2-orange: #f0640c;
+    --challenge-complete: #5ddf51;
 
     --challenge-width: 1000px;
     --challenge-margin: 30px;
@@ -84,6 +85,27 @@ body {
 
     display: flex;
     flex-direction: column;
+    color: #ffffffee;
+}
+
+.challenges_container h1 {
+    margin-left: calc(var(--challenge-margin) * 2);
+    margin-top: calc(var(--challenge-margin) * 3);
+    margin-bottom: var(--challenge-margin);
+    
+    font-family: "kenyan-coffee";
+    font-size: 4em;
+}
+
+.challenges_container hr {
+    width: 95%;
+    align-self: center;
+
+    margin-bottom: 5px;
+    margin-bottom: var(--challenge-margin);
+
+    height: 2px;
+    border-radius: 50px;
 }
 
 .challenge {
@@ -95,7 +117,7 @@ body {
         linear-gradient(300deg, #00000000 20%, #f0630c10 80%);
 
     
-    gap: 3%;
+    gap: var(--challenge-padding);
     display: flex;
 
     padding-top: var(--challenge-padding);
@@ -126,13 +148,18 @@ body {
     margin-left: auto;
     margin-bottom: auto;
 
-    background-color: #f0630c21;
+    background-color: #0ca8f021;
 
     border-radius: calc(var(--challenge-width) / 80);
     
     outline-style: solid;
     outline-width: 2px;
-    outline-color: var(--ow1-orange);
+    outline-color: #25ccffee;
+}
+
+.challenge video {
+    width: 100%;
+    padding-top: var(--challenge-padding);
 }
 
 .challenge .details {
@@ -152,4 +179,10 @@ body {
 
     font-size: var(--fs-challenge-description);
     max-width: 100%;
+}
+
+.complete {
+    background-color: #26993b21;
+    background-image: none;
+    outline-color: var(--challenge-complete);
 }
