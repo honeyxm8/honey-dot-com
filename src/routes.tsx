@@ -1,16 +1,18 @@
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter, Outlet } from "react-router";
 import Home from "./home/home";
+import Stream from "./stream/stream";
 
 function Root() {
-    return <h1>Hello world!!</h1>;
+    return <Outlet />;
 }
 
 export const router = createBrowserRouter([
     { 
-        path: "/", 
-        Component: Home,
+        path: "/",  
+        Component: Root,
         children: [
-            { index: true, Component: Home}
+            { index: true, Component: Home},
+            { path: "stream", Component: Stream},
         ],
     },
 ]);
