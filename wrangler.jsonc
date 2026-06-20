@@ -1,7 +1,5 @@
 {
-  "name": "my-static-site",
-  "compatibility_date": "2026-06-18",
-  "assets": {
-    "directory": "."
-  }
+  "name": "honeyxm8-dot-com",
+  "compatibility_date": "2026-06-20",
+  "main": "src/main.tsx"
 }

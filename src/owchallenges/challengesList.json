@@ -1,0 +1,276 @@
+{
+    "easy": [
+        {
+            "title": "If You Can't Fly, Fall",
+            "description": "Get a Final Blow on a Flying Enemy using Doomfist's Rocket Punch",
+            "challenge_icon": "if_you_cant_fly.png",
+            "hero_icon": "Icon-Doomfist.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Down-pour",
+            "description": "Get an Environmental Kill with Hazard's Downpour",
+            "challenge_icon": "down_pour.png",
+            "hero_icon": "Icon-Hazard.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Weapons Jammed",
+            "description": "As Wrecking Ball, achieve a Non-Environmental Solo Kill on an Enemy without Primary Fire or Minefield",
+            "challenge_icon": "weapons_jammed.png",
+            "hero_icon": "Icon-Wrecking_Ball.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "When Pigs Fly",
+            "description": "As Roadhog, Hook an Enemy off an edge while tethered to Jetpack Cat's Lifeline",
+            "challenge_icon": "when_pigs_fly.png",
+            "hero_icon": "Icon-Roadhog.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "On Schedule",
+            "description": "Use Jetpack Cat's Catnapper to get an Enemy hit by a Train",
+            "challenge_icon": "on_schedule.png",
+            "hero_icon": "Icon-Jetpack_Cat.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Deathgrip",
+            "description": "Assist in at least 2 Kills by repositioning a friendly Ultimate with Lifeweaver's Lifegrip",
+            "challenge_icon": "deathgrip.png",
+            "hero_icon": "Icon-Lifeweaver.webp",
+            "completed": false,
+            "video": "none"
+        }
+    ],
+    "medium": [
+        {
+            "title": "Terrable Terrable Knockback",
+            "description": "With a single use of Orisa's Terrasurge to get 3 Environmental Kills in Ilios's Well",
+            "challenge_icon": "terrable_terrable_knockback.png",
+            "hero_icon": "Icon-Orisa.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Gravity",
+            "description": "Get 2 Environmental Kills with 1 use of Zarya's Gravtion Surge",
+            "challenge_icon": "gravity.png",
+            "hero_icon": "Icon-Zarya.webp",
+            "completed": true,
+            "video": "gravity.mp4"
+        },
+        {
+            "title": "\"Falling\" Asleep",
+            "description": "Achieve an Envrionmental Kill using Sleep Dart",
+            "challenge_icon": "falling_asleep.png",
+            "hero_icon": "Icon-Ana.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Flawless Victory",
+            "description": "Complete a match without a single Death on your team",
+            "challenge_icon": "flawless_victory.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Katrina",
+            "description": "Get a Play Of The Game while playing Battle Mercy",
+            "challenge_icon": "katrina.png",
+            "hero_icon": "Icon-Mercy.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "More Bombs",
+            "description": "As Junkrat, achieve 2 One Shot Combos in a row without touching the ground",
+            "challenge_icon": "more_bombs.png",
+            "hero_icon": "Icon-Junkrat.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Proactive Environmentalism",
+            "description": "Use Lifeweaver's Tree of Life to block an enemy's Ultimate",
+            "challenge_icon": "proactive_environmentalism.png",
+            "hero_icon": "Icon-Lifeweaver.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "A Shattered Hardt",
+            "description": "Cancel an enemy Reinhardt's Earth Shatter by using your own Earth Shatter",
+            "challenge_icon": "a_shattered_hardt.png",
+            "hero_icon": "Icon-Reinhardt.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Inconspicuous",
+            "description": "Delay the Payload with the Junkrat's Lounging emote for at least 30 seconds",
+            "challenge_icon": "inconspicuous.png",
+            "hero_icon": "Icon-Junkrat.webp",
+            "completed": false,
+            "video": "none"
+        }
+    ],
+    "hard": [
+        {
+            "title": "Bad Positioning",
+            "description": "Get 3 Final Blows with a single use of Dva's Call Mech",
+            "challenge_icon": "bad_positioning.png",
+            "hero_icon": "Icon-D.Va.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Tool In Hand",
+            "description": "Achieve a Play Of The Game as Torbjorn with only Your Hammer and Turret",
+            "challenge_icon": "tool_in_hand.png",
+            "hero_icon": "Icon-Torbjörn.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "No Nano Needed",
+            "description": "Get a Solo Team Wipe using blade without any Buffs (e.g. Nano, Dmg Boost)",
+            "challenge_icon": "no_nano_needed.png",
+            "hero_icon": "Icon-Genji.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Brothers",
+            "description": "As Genji, Deflect one of Hanzo's Dragonstrikes",
+            "challenge_icon": "brothers.png",
+            "hero_icon": "Icon-Genji.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Speedrun",
+            "description": "Win a Match in under 2 minutes",
+            "challenge_icon": "speedrun.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "One Person Army",
+            "description": "Get at least 5 simultaneous Final Blows",
+            "challenge_icon": "one_person_army.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Donkey Style",
+            "description": "Obtain a Headshot Kill with Hanzo's Dragonstrike",
+            "challenge_icon": "donkey_style.png",
+            "hero_icon": "Icon-Hanzo.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Hero Of Anti-Air Defense",
+            "description": "As Junkrat, Land on a Pharah's head to use Rip-Tire and kill them",
+            "challenge_icon": "hero_of_anti_air_defense.png",
+            "hero_icon": "Icon-Junkrat.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Think Thrice",
+            "description": "Get 3 Final Blows with a single use of Tracer's Pulse Bomb",
+            "challenge_icon": "think_thrice.png",
+            "hero_icon": "Icon-Tracer.webp",
+            "completed": false,
+            "video": "none"
+        }
+    ],
+    "impossible": [
+        {
+            "title": "1 Shot... 2 Kills?",
+            "description": "Get 2 Final Blows with one of Widowmaker's Scoped Shots (perk required)",
+            "challenge_icon": "1_shot_2_kills.png",
+            "hero_icon": "Icon-Widowmaker.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Crash Take Off",
+            "description": "Use Winston's Jump Pack to get a Non-Environmental Final Blow on an enemy without landing on them",
+            "challenge_icon": "crash_take_off.png",
+            "hero_icon": "Icon-Winston.webp",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Lebron James",
+            "description": "Get a basketball in the enemy teams hoop",
+            "challenge_icon": "lebron_james.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "People Still Play This?",
+            "description": "Queue into a Non-Event Arcade Game",
+            "challenge_icon": "people_still_play_this.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        }
+    ],
+    "puzzle": [
+        {
+            "title": "Draw",
+            "description": "Draw a game in Quick Play",
+            "challenge_icon": "puzzle.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Express Shipping",
+            "description": "Have 2 of Jetpack Cat's Tethers attatched to the same enemy at one time",
+            "challenge_icon": "puzzle.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "Trees Climbing Trees?",
+            "description": "Place a Tree of Life on top of an enemy Lifeweaver's Tree of Life",
+            "challenge_icon": "puzzle.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "On Your Feet",
+            "description": "As Jetpack Cat, get launched by a Bounce Pad",
+            "challenge_icon": "puzzle.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        },
+        {
+            "title": "And Stay Out",
+            "description": "Eliminate an Enemy while they are within their Spawn Room on a Control Map.",
+            "challenge_icon": "puzzle.png",
+            "hero_icon": "none",
+            "completed": false,
+            "video": "none"
+        }
+    ]
+}
