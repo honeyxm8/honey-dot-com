@@ -23,14 +23,14 @@
 
 @font-face {
     font-family: "kenyan-coffee";
-    src: url("./fonts/kenyan_coffee_rg.otf") format("truetype");
+    src: url("/fonts/kenyan_coffee_rg.otf") format("opentype");
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: "kenyan-coffee-it";
-    src: url("./fonts/kenyan_coffee_rg_it.otf") format("truetype");
+    src: url("/fonts/kenyan_coffee_rg_it.otf") format("opentype");
     font-weight: normal;
     font-style: normal;
 }
