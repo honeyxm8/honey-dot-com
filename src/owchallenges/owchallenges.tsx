@@ -17,7 +17,7 @@ function OWChallenges() {
                 <div className="challenges_container">
                         {/* Easy */}
                         <h1 style={{color: pageColors.easy}}>Easy - 3 Points</h1>
-                        <hr style={{backgroundColor: pageColors.easy, color: pageColors.easy}} noshade />
+                        <hr style={{backgroundColor: pageColors.easy, color: pageColors.easy}} />
                         {
                             challengesList.easy.map((challenge, _) => 
                                 <Challenge 
@@ -34,7 +34,7 @@ function OWChallenges() {
 
                         {/* Medium */}
                         <h1 style={{color: pageColors.medium}}>Medium - 5 Points</h1>
-                        <hr style={{backgroundColor: pageColors.medium, color: pageColors.medium}} noshade />
+                        <hr style={{backgroundColor: pageColors.medium, color: pageColors.medium}} />
                         {
                             challengesList.medium.map((challenge, _) => 
                                 <Challenge 
@@ -51,7 +51,7 @@ function OWChallenges() {
 
                         {/* Hard */}
                         <h1 style={{color: pageColors.hard}}>Hard - 10 Points</h1>
-                        <hr style={{backgroundColor: pageColors.hard, color: pageColors.hard}} noshade />
+                        <hr style={{backgroundColor: pageColors.hard, color: pageColors.hard}} />
                         {
                             challengesList.hard.map((challenge, _) => 
                                 <Challenge 
@@ -68,7 +68,7 @@ function OWChallenges() {
 
                         {/* Impossible */}
                         <h1 style={{color: pageColors.impossible}}>Impossible - 50 Points</h1>
-                        <hr style={{backgroundColor: pageColors.impossible, color: pageColors.impossible}} noshade />
+                        <hr style={{backgroundColor: pageColors.impossible, color: pageColors.impossible}} />
                         {
                             challengesList.impossible.map((challenge, _) => 
                                 <Challenge 
@@ -85,7 +85,7 @@ function OWChallenges() {
 
                         {/* Puzzle */}
                         <h1 style={{color: pageColors.puzzle}}>Puzzle - 20 Points</h1>
-                        <hr style={{backgroundColor: pageColors.puzzle, color: pageColors.puzzle}} noshade />
+                        <hr style={{backgroundColor: pageColors.puzzle, color: pageColors.puzzle}} />
                         {
                             challengesList.puzzle.map((challenge, _) => 
                                 <Challenge 
