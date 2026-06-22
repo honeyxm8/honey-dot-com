@@ -1,33 +1,3 @@
-* {
-    padding: 0;
-    margin: 0;
-}
-
-body {
-    background-color: #19191a;
-}
-
-h1 {
-    color: #f07a2b;
-    font-family:  'quicksand', sans-serif;
-    font-weight: 500;
-    font-size: 3em;
-
-    text-align: center;
-    padding-bottom: 0.2em;
-}
-
-p {
-    font-family: 'quicksand', sans-serif;
-    font-weight: 400;
-    font-size: 3em;
-
-    color: #ffffff;
-    opacity: 0.9;
-    
-    padding-left: 0vw;
-}
-
 .content-wrapper {
     min-width: 100vw;
     min-height: 100vh;
@@ -49,43 +19,40 @@ p {
 }
 
 
-
-
-.goal_container {
+.goal-container {
     padding-top: 6em;
-}
-
-.goal_container h1 {
-    font-size: 5em;
-    padding-bottom: 0.2em;
-}
-
-.goal_container p {
-    font-size: 3em;
-    padding-bottom: 0.2em;
+    align-items: center;
     text-align: center;
 }
 
+.goal-container p {
+    font-size: var(--fs-h2);
+    padding-bottom: 0.2em;
+}
 
 
-.details_container_container { /* This is NOT legacy and you should remember that. */
+
+.details-container-container { /* This is NOT legacy and you should remember that. */
     align-self: center;
     padding-bottom: 20vh;
+    padding-top: 5em;
+    display: flex;
+    flex-direction: column;
+    gap: 5em;
 }
 
-.details_container {
+.details-container {
     align-self: center;
-    max-width: 80vw;
+    max-width: 45vw;
     width: 50em;
-    padding-top: 6em;
 }
 
-.details_container h1 {
+.details-container h1 {
     text-align: left;
 }
 
-.details_container p {
+.details-container p {
     font-size: 1.8em;
-    text-align: justify;
+    /* text-align: justify; */
     text-justify: inter-word;
 }

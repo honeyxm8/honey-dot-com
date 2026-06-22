@@ -21,61 +21,7 @@
     }
 }
 
-@font-face {
-    font-family: "kenyan-coffee";
-    src: url("/fonts/kenyan_coffee_rg.otf") format("opentype");
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: "kenyan-coffee-it";
-    src: url("/fonts/kenyan_coffee_rg_it.otf") format("opentype");
-    font-weight: normal;
-    font-style: normal;
-}
-
-
-
-
-* {
-    padding: 0;
-    margin: 0;
-}
-
-body {
-    background-color: #19191a;
-}
-
-
-.challenge_nav {
-    position: absolute;
-    x: 0;
-    y: 0;
-    font-family: "Lexend";
-    width: 15em;
-
-    display: flex;
-    flex-direction: column;
-}
-
-.challenge_nav a {
-    margin-left: 2em;
-}
-
-
-.challenges_wrapper {
-    min-width: 100vw;
-    min-height: 100vh;
-    width: 100%;
-    height: 100%;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.challenges_container {
+.challenges-container {
 
     width: var(--challenge-width);
     max-width: 90vw;
@@ -88,16 +34,17 @@ body {
     color: #ffffffee;
 }
 
-.challenges_container h1 {
-    margin-left: calc(var(--challenge-margin) * 2);
+.challenges-container h1 {
     margin-top: calc(var(--challenge-margin) * 3);
     margin-bottom: var(--challenge-margin);
     
     font-family: "kenyan-coffee";
+    align-self: center;
+    text-align: center;
     font-size: 4em;
 }
 
-.challenges_container hr {
+.challenges-container hr {
     width: 95%;
     align-self: center;
 
@@ -135,12 +82,12 @@ body {
 }
 
 
-.challenge .challenge_icon {
+.challenge .challenge-icon {
     width: calc(var(--challenge-width) / 10);
     height: calc(var(--challenge-width) / 10);
 }
 
-.challenge .hero_icon {
+.challenge .hero-icon {
     width: calc(var(--challenge-width) / 10);
     height: calc(var(--challenge-width) / 10);
 
