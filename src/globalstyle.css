@@ -1,0 +1,88 @@
+@font-face {
+    font-family: "kenyan-coffee";
+    src: url("/fonts/kenyan_coffee_rg.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "kenyan-coffee-it";
+    src: url("/fonts/kenyan_coffee_rg_it.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --honeyxm8-orange: #f07a2b;
+    --fs-p: 2.5em;
+    --fs-h1: 4em;
+    --fs-h2: 3em
+}
+
+@media (max-width: 1200px) {
+    :root {
+        --fs-p: 1.5em;
+        --fs-h1: 3em;
+        --fs-h2: 2em
+    }
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #19191a;
+}
+
+h1 {
+    font-family:  'quicksand', sans-serif;
+    font-size: var(--fs-h1);
+    font-weight: 500;
+    font-size: var(--fs-h1);
+
+    color: var(--honeyxm8-orange);
+    opacity: 0.95;
+
+    padding-bottom: 0.2em;
+}
+
+h2 {
+    font-family:  'quicksand', sans-serif;
+    font-size: var(--fs-h2);
+    font-weight: 400;
+    font-size: var(--fs-h2);
+
+    color: var(--honeyxm8-orange);
+    opacity: 0.95;
+
+    padding-bottom: 0.2em;
+}
+
+p {
+    font-family: 'quicksand', sans-serif;
+    font-size: var(--fs-p);
+
+    color: #ffffff;
+    opacity: 0.9;
+}
+
+.content-wrapper {
+    min-width: 100vw;
+    min-height: 100vh;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+}
+.layout-left {
+    justify-content: flex-start;
+}
+.layout-center {
+    justify-content: center;
+}
+.layout-true-center {
+    justify-content: center;
+    align-items: center;
+}

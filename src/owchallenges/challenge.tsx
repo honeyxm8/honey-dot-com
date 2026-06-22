@@ -23,12 +23,12 @@ function Challenge({title, description, challengeIcon, heroIcon, completed, vide
 
     return (
         <div className={"challenge" + (completed ? " completed" : "")}>
-            {challengeSrc && <img className="challenge_icon" src={challengeSrc} alt={title + " challenge"} />}
+            {challengeSrc && <img className="challenge-icon" src={challengeSrc} alt={title + " challenge"} />}
             <div className="details">
                 <h2>{title}</h2>
                 <p>{description}</p>
             </div>
-            {heroSrc && <img className="hero_icon" src={heroSrc} alt={title + " hero"} />}
+            {heroSrc && <img className="hero-icon" src={heroSrc} alt={title + " hero"} />}
             { completed && <video controls>
                 <source src={videoSrc} />
             </video>}

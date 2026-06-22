@@ -13,10 +13,11 @@ const pageColors = {
 function OWChallenges() {
     return (
         <>
-            <div className="challenges_wrapper">
-                <div className="challenges_container">
+            <title>Overwatch Challenges - honeyxm8</title>
+            <div className="content-wrapper layout-center">
+                <div className="challenges-container">
                         {/* Easy */}
-                        <h1 style={{color: pageColors.easy}}>Easy - 3 Points</h1>
+                        <h1 className="challenge-category" style={{color: pageColors.easy}}>Easy - 3 Points</h1>
                         <hr style={{backgroundColor: pageColors.easy, color: pageColors.easy}} />
                         {
                             challengesList.easy.map((challenge, _) => 
