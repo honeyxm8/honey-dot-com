@@ -86,3 +86,16 @@ p {
     justify-content: center;
     align-items: center;
 }
+
+
+.h-container {
+    display: flex;
+    flex-direction: row;
+    gap: 5em;
+}
+
+.v-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5em;
+}
