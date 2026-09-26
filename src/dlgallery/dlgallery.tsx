@@ -28,12 +28,12 @@ function DLGallery() {
                     <div className="gallery-grid">
                         {
                             imageNames.map((name, index) => {
-                                const imageUrl = `./assets/${name}`;
+                                const imageUrl = new URL(`./assets/${name}`, import.meta.url).href;
 
                                 return (
                                     <img 
                                         key={index} 
-                                        src={new URL(imageUrl, import.meta.url).href}
+                                        src={imageUrl}
                                         alt={name}
                                         onClick={() => handleImageClick(imageUrl)}
                                     />
