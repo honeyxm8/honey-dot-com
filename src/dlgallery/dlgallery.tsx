@@ -4,16 +4,13 @@ function DLGallery() {
 
     const imageNames = [
         "funny_cow_image.jpg",
-        "knockdown.webp",
+        "knockdown.jpg",
         "unbind_your_parry_key.jpg"
     ]
     
 
-    const handleImageClick = (imageUrl: String) => {
-        // Get the absolute URL (or relative, depending on what you prefer)
-        const fullUrl = window.location.origin + imageUrl
-
-        navigator.clipboard.writeText(fullUrl)
+    const handleImageClick = (imageUrl: string) => {
+        navigator.clipboard.writeText(imageUrl)
     }
 
     return (
