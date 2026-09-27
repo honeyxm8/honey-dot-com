@@ -3,9 +3,13 @@ import "./dlgallery.css"
 function DLGallery() {
 
     const imageNames = [
+        "all_might.jpg",
+        "brick_wall.jpg",
         "funny_cow_image.jpg",
         "knockdown.jpg",
-        "unbind_your_parry_key.jpg"
+        "no_maidens.jpg",
+        "unbind_your_parry_key.jpg",
+        "yippee.jpg"
     ]
     
 
